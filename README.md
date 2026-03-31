@@ -40,7 +40,7 @@
 
 ### 📈 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nithishgoud1912&show_icons=true&theme=terminal&count_private=true" alt="Github Stats" />
+  
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=nithishgoud1912&theme=terminal" alt="GitHub Streak" />
 </p>
 
