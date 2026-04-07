@@ -19,11 +19,20 @@
         <li>🚀 Architect of <b>SwiftStock</b> & <b>NexIDE</b>.</li>
         <li>💬 Ask me about <b>Next.js 15, Prisma, or the Anti-Gravity Stack</b>.</li>
         <li>📫 Reach me at: <a href="mailto:nanigoud191206@gmail.com">nanigoud191206@gmail.com</a></li>
+        <li>🌐 Portfolio: <a href="https://nithishgoud1912.github.io/PortFolio"><b>nithishgoud1912.github.io/PortFolio</b></a></li>
         <li>⚡ Fun fact: I believe <i>latency is a bug</i> that can always be optimized away.</li>
       </ul>
     </td>
   </tr>
 </table>
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-000000?style=for-the-badge&logoColor=white)](https://nithishgoud1912.github.io/PortFolio)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nanigoud191206@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nithishgoud1912)
+
+</div>
 
 ---
 
@@ -40,11 +49,11 @@
 ---
 
 ### 📂 Featured Work
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| **NexIDE** | A cloud-native IDE for real-time collaborative coding. | React, Node.js, WebSockets |
-| **SwiftStock** | SaaS platform for high-velocity inventory management. | Next.js, Prisma, PostgreSQL |
-| **TaskFlow** | Full-stack task manager with RBAC & secure JWT auth. | Express, MongoDB, Node.js |
+| Project | Description | Tech Stack | Links |
+| :--- | :--- | :--- | :---: |
+| **SwiftStock** | Inventory management SaaS platform with real-time analytics and role-based dashboards for SMEs. | Next.js, Prisma, PostgreSQL, Clerk | [![Live](https://img.shields.io/badge/Live_Demo-00C853?style=flat-square&logo=vercel&logoColor=white)](https://swift-stock-seven.vercel.app/) [![GitHub](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/nithishgoud1912/SwiftStock) |
+| **Team Task Manager** | Enterprise-ready RBAC project management with task assignment, JWT auth & email notifications. | React, Node.js, Express, MongoDB | [![GitHub](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/nithishgoud1912/Task-Manager) |
+| **NexIDE** | High-performance web-based IDE for rapid development, launchable via npx command. | Next.js, Monaco Editor, OAuth | [![GitHub](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/nithishgoud1912/NexIDE) |
 
 ---
 
